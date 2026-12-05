@@ -24,11 +24,11 @@ tags:
 title: The BLUE Files
 type: rpg
 ---
-[*Blades '68*](/rpg/blades-68-denee) attracted so much attention that a bunch of talented RPG designers jumped in to create additional content right from the Kickstarter launch. *The BLUE Files* are that extra content, new factions, cold opens, ticking time bombs, in-game documents, and setting fiction. The individual pieces vary between excellent and okay, but, coming from so many contributors, they lack the unity of the base book. I'd like to call out some of my favorite parts.
+[*Blades '68*](/rpg/blades-68-denee) attracted so much attention that a bunch of talented RPG designers jumped in to create additional content right from the Kickstarter launch. *The BLUE Files* are that extra content: new factions, cold opens, ticking time bombs, in-game documents, and setting fiction. The individual pieces vary between excellent and okay, but, coming from so many contributors, they lack the unity of the base book. I'd like to call out some of my favorite parts.
 
 "The Prometheus Box," a cold open by Stras Acimovic, of [*Band of Blades*](/rpg/band-of-blades-acimovic-john-leboeuf-little), has the crew heisting a glowing, vibrating orb of infinite power from a train traveling through the ghost-haunted void. Shawn and Navi Drake, of [*Court of Blades*](/rpg/court-of-blades-drake-navi-c-drake), contribute player-facing rules: Shawn's Plazskuller crew, which is *Rollerball* with electroplasmic tech and a slew of rivals, and Navi's Demon playbook.
 
-"Haute Couture" by Briar Sovereign introduces the dueling fashion houses of avant-garde REZIDUE ("tomorrow's fashion at yesterday's prices") and the formal wear atelier Bleakwell & Co, both of whom have breached the integrity of space-time seeking the sharpest looks. In "Ratical Thought," Avalyn Ramsay, of [*Beam Saber*](/rpg/beam-saber-ramsay), introduces a collective of escaped telepathic lab rats organizing a Communist revolution.
+"Haute Couture" by Briar Sovereign introduces the dueling fashion houses of avant-garde REZIDUE ("tomorrow's fashion at yesterday's prices") and the formal wear atelier Bleakwell & Co, both of whom have breached the integrity of space-time seeking the sharpest looks. In "Ratical Thought," Avalyn Ramsay, of [*Beam Saber*](/rpg/beam-saber-ramsay), introduces a collective of telepathic escaped lab rats organizing a Communist revolution!
 
 In-setting documents lay out a mysterious theft of artifacts from Charterhall ("From the Desk of Iyana Sandilaw" by Caro Asercion) and provide pamphlets and news clippings from the radical youth, by John Leboeuf-Little and Laurie O'Connel. There are also explorations of Doskvol culture across movies, music, comic books, and sexuality ("Blades '69" by April Walsh).
 
