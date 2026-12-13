@@ -14,7 +14,7 @@ rating: 5.0
 reads:
 - date_finished: 2025-07-05
   year: 2025
-series: Land of Exiles
+series: Land of Exile
 series_number: 2
 tags:
 - fantasy
