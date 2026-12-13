@@ -21,8 +21,8 @@ tags:
 title: The Refugees
 type: book
 ---
-In *The Refugees*, Nguyen rehearses the themes that made him famous [*The Sympathizer*](/book/the-sympathizer-nguyen): the Vietnamese-America refugee experience, identity, and the wounds that love inflicts on us. Each of these stories is a crystalline portrait of a person in distress, the scenarios balancing between the poignant and the absurd.
+In *The Refugees*, Nguyen rehearses the themes that made him famous in [*The Sympathizer*](/book/the-sympathizer-nguyen): the Vietnamese-American refugee experience, identity, and the wounds that love inflicts on us. Each of these stories is a crystalline portrait of a person in distress, the scenarios balancing between the poignant and the absurd.
 
-Two stories that'll stick with me are "War Years", which is about a family of grocers in San Jose dealing with an anti-Communist fanatic raising funds to restart the Vietnam War, and "The Transplant", where a sad-sack American gets entangled in the schemes of a con-artist selling "better than genuine" counterfeit luxury clothing.
+Two stories that'll stick with me are "War Years", which is about a family of grocers in San Jose dealing with an anti-Communist fanatic raising funds to restart the Vietnam War, and "The Transplant", where a sad-sack American gets entangled in the schemes of a con artist selling "better than genuine" counterfeit luxury clothing.
 
-Short stories are necessarily smaller and more intimate than novels. One of the strengths of *The Sympathizer* was its grand black farce and redoubling of role and perception. In this collection, that is replaced with a succession of empty epiphanies, our narrators facing a situation where words fail. Nguyen is very much a professor of English literature, and he write with the form of the modern literary short story rather than transcending it. 
+Short stories are necessarily smaller and more intimate than novels. One of the strengths of *The Sympathizer* was its grand black farce and redoubling of role and perception. In this collection, that is replaced with a succession of empty epiphanies, our narrators facing a situation where words fail. Nguyen is very much a professor of English literature, and he writes within the form of the modern literary short story rather than transcending it. 
