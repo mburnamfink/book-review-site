@@ -120,11 +120,17 @@ const decades = [...decadeMap.entries()]
           </div>
 
           <div class="sidebar-section">
-            <div class="sidebar-heading">Tags</div>
-            <ul class="sidebar-links">
+            <div class="sidebar-heading sidebar-heading--sortable">
+              Tags
+              <span class="tag-sort" role="group" aria-label="Sort tags">
+                <button type="button" class="tag-sort-btn active" data-tag-sort="count" aria-pressed="true" title="Sort by number of reviews">Count</button>
+                <button type="button" class="tag-sort-btn" data-tag-sort="alpha" aria-pressed="false" title="Sort alphabetically">A–Z</button>
+              </span>
+            </div>
+            <ul class="sidebar-links" id="tag-list">
               <li><button class="sidebar-link" data-filter-tag="">All tags</button></li>
               {allTags.map(({ tag, count }) => (
-                <li>
+                <li data-tag={tag}>
                   <button class="sidebar-link" data-filter-tag={tag}>
                     {tag}<span class="sidebar-count">{count}</span>
                   </button>
@@ -400,6 +406,34 @@ document.querySelectorAll('.sidebar-link[data-filter-year]').forEach(el => {
     render();
   });
 });
+
+// Sidebar tag order: a display preference, so it's kept in localStorage, not the URL.
+// The server renders tags by count; remember that order so we can switch back to it.
+const tagList = document.getElementById('tag-list');
+const tagsByCount = [...tagList.querySelectorAll('li[data-tag]')];
+const tagsByName = [...tagsByCount].sort((a, b) =>
+  a.dataset.tag.localeCompare(b.dataset.tag, 'en', { sensitivity: 'base', numeric: true })
+);
+
+function applyTagSort(order) {
+  tagList.append(...(order === 'alpha' ? tagsByName : tagsByCount));
+  document.querySelectorAll('.tag-sort-btn').forEach(el => {
+    const isActive = el.dataset.tagSort === order;
+    el.classList.toggle('active', isActive);
+    el.setAttribute('aria-pressed', String(isActive));
+  });
+}
+
+document.querySelectorAll('.tag-sort-btn').forEach(el => {
+  el.addEventListener('click', () => {
+    applyTagSort(el.dataset.tagSort);
+    try { localStorage.setItem('tagSort', el.dataset.tagSort); } catch {}
+  });
+});
+
+try {
+  if (localStorage.getItem('tagSort') === 'alpha') applyTagSort('alpha');
+} catch {}
 
 // Sort buttons
 document.querySelectorAll('.sort-btn').forEach(el => {
